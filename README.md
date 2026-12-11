@@ -1,0 +1,8 @@
+streamlit>=1.38.0
+pandas>=2.2.0
+numpy>=1.26.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+groq>=0.11.0
+python-dotenv>=1.0.1
+tabulate>=0.9.0
